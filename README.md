@@ -39,11 +39,7 @@ and i'm turning that into infrastructure work: containers, ci/cd, and the cloud.
  
 </div>
  
-✦ **[ReDMC](https://github.com/berdygulovaldiyar/ReDMC)** — containerized multi-service app: Next.js frontend, PostgreSQL, Redis cache, MinIO object storage, all routed through Traefik <br />
-✦ **[lfs-build](https://github.com/berdygulovaldiyar/lfs-build)** — my Linux From Scratch build, plus custom XanMod kernel configs <br />
-✦ **[bootloader-lab](https://github.com/berdygulovaldiyar/bootloader-lab)** — Limine, rEFInd and Secure Boot configs for multi-boot machines <br />
-✦ **[dotfiles](https://github.com/berdygulovaldiyar/dotfiles)** — terminal and desktop rices for Wayland and X11 <br />
-✦ **[retro-web](https://github.com/berdygulovaldiyar/retro-web)** — a 2000s MySpace-style web app on Firebase, with custom pixel art
+✦ **[ReDMC (WIP]** — containerized multi-service app: Next.js frontend, PostgreSQL, Redis cache, MinIO object storage, all routed through Traefik <br />
  
 <br />
  
